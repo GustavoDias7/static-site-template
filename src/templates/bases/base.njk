@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>
+    {{website_name}} | {% block title %}Default title{% endblock %}
+  </title>
+  <link rel="stylesheet" href="../css/pages/{% block css %}{% endblock %}.css" />
+  <link rel="icon" type="image/x-icon" href="../../img/favicon.png">
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <meta property="og:title" content="{{website_name}}" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:description" content=" Criando experiências, superando expectativas.">
+  <meta property="og:url" content="/" />
+  <meta property="og:image" content="../../img/logo.png" />
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta property="og:site_name" content="{{website_name}}">
+  <meta name="twitter:image:alt" content="Logo {{website_name}}">
+  <meta name="twitter:site" content="@twitter">
+</head>
+
+<body>
+  <div id="app">
+    {% block content %}{% endblock %}
+  </div>
+  {% block script %}{% endblock %}
+  <script src="../js/pages/{% block js %}{% endblock %}.js"></script>
+</body>
+
+</html>
