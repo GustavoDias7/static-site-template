@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{website_lang}}">
 
 <head>
   <meta charset="UTF-8" />
@@ -8,16 +8,15 @@
     {{website_name}} | {% block title %}Default title{% endblock %}
   </title>
   <link rel="stylesheet" href="../css/pages/{% block css %}{% endblock %}.css" />
-  <link rel="icon" type="image/x-icon" href="../../img/favicon.png">
-  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" type="image/x-icon" href="../img/favicon.png">
 
+  <meta name="theme-color" content="{{theme_color}}" />
   <meta property="og:title" content="{{website_name}}" />
   <meta property="og:type" content="website" />
-  <meta name="twitter:description" content=" Criando experiências, superando expectativas.">
-  <meta property="og:url" content="/" />
-  <meta property="og:image" content="../../img/logo.png" />
+  <meta name="twitter:description" content="{{website_description}}">
+  <meta property="og:url" content="{{website_url}}" />
+  <meta property="og:image" content="../img/logo.png" />
   <meta name="twitter:card" content="summary_large_image">
-
   <meta property="og:site_name" content="{{website_name}}">
   <meta name="twitter:image:alt" content="Logo {{website_name}}">
   <meta name="twitter:site" content="@twitter">
